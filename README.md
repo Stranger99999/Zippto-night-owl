@@ -1,2 +1,3 @@
-# Zippto-night-owl
-AI
+Built a reproducible Python + DuckDB cleaning, SQL, unit-economics, and A/B experiment pipeline for the Zippto Night Owl dataset (316,981 clean delivered orders across 16 weeks, zero raw data committed).
+Produced the 12-question answer log (`queries.sql`, `answers.md`), data-quality audit (`data_quality.md`), experiment readout (`experiment.md`), Tableau Public export (`tableau_orders.csv`, check totals in `tableau_checks.md`), and charts.
+Delivered a CFO decision memo and full executive report in `report.md` and `report.pdf` (with AI-judgment checks grounded in real session findings and a placeholder for the Tableau Public dashboard link).
